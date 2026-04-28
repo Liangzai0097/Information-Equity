@@ -1,0 +1,259 @@
+@import '../../styles/variables.scss';
+
+.post-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: calc(200rpx + env(safe-area-inset-bottom));
+}
+
+.form-section {
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  padding-top: calc($spacing-md + 88px);
+}
+
+.form-item {
+  margin-bottom: $spacing-lg;
+  position: relative;
+
+  &--full {
+    margin-bottom: $spacing-xl;
+  }
+
+  &--row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.form-label {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-secondary;
+  margin-bottom: $spacing-sm;
+}
+
+.picker-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: $bg-secondary;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-lg;
+}
+
+.picker-text {
+  font-size: $font-size-base;
+  color: $text-primary;
+}
+
+.picker-arrow {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.form-input {
+  width: 100%;
+  background-color: $bg-secondary;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-lg;
+  font-size: $font-size-base;
+  color: $text-primary;
+}
+
+.form-textarea {
+  width: 100%;
+  min-height: 400rpx;
+  background-color: $bg-secondary;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-lg;
+  font-size: $font-size-base;
+  color: $text-primary;
+  line-height: 1.6;
+}
+
+.char-count {
+  position: absolute;
+  right: 16rpx;
+  bottom: 16rpx;
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: $spacing-sm;
+}
+
+.suggestion-item {
+  padding: 8rpx 20rpx;
+  background-color: $color-primary-50;
+  border-radius: $radius-full;
+  border: 1px solid $color-primary-200;
+}
+
+.suggestion-text {
+  font-size: $font-size-xs;
+  color: $color-primary-600;
+}
+
+.tags-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.selected-tag {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx 20rpx;
+  background-color: $color-primary-600;
+  border-radius: $radius-full;
+}
+
+.tag-text {
+  font-size: $font-size-xs;
+  color: $text-inverse;
+}
+
+.tag-close {
+  font-size: $font-size-sm;
+  color: $text-inverse;
+  opacity: 0.8;
+}
+
+.add-tag-btn {
+  padding: 8rpx 20rpx;
+  border: 1px dashed $color-primary-400;
+  border-radius: $radius-full;
+}
+
+.add-tag-text {
+  font-size: $font-size-xs;
+  color: $color-primary-600;
+}
+
+.tag-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: $spacing-sm;
+  padding: $spacing-sm;
+  background-color: $bg-secondary;
+  border-radius: $radius-lg;
+}
+
+.tag-suggestion {
+  padding: 8rpx 20rpx;
+  background-color: $bg-primary;
+  border-radius: $radius-full;
+  border: 1px solid $border-primary;
+}
+
+.tag-suggestion-text {
+  font-size: $font-size-xs;
+  color: $text-secondary;
+}
+
+.image-upload-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.upload-btn {
+  width: 160rpx;
+  height: 160rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: $bg-secondary;
+  border: 1px dashed $border-primary;
+  border-radius: $radius-lg;
+}
+
+.upload-icon {
+  font-size: 48rpx;
+  margin-bottom: 8rpx;
+}
+
+.upload-text {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.toggle-switch {
+  width: 80rpx;
+  height: 48rpx;
+  background-color: $color-neutral-300;
+  border-radius: $radius-full;
+  position: relative;
+  transition: all $duration-fast;
+
+  &--on {
+    background-color: $color-primary-600;
+
+    .toggle-circle {
+      transform: translateX(32rpx);
+    }
+  }
+}
+
+.toggle-circle {
+  position: absolute;
+  left: 4rpx;
+  top: 4rpx;
+  width: 40rpx;
+  height: 40rpx;
+  background-color: $bg-primary;
+  border-radius: $radius-full;
+  transition: all $duration-fast;
+}
+
+.submit-section {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  padding-bottom: calc($spacing-md + env(safe-area-inset-bottom));
+  box-shadow: 0 -4rpx 16rpx rgba(0, 0, 0, 0.05);
+}
+
+.tips {
+  margin-bottom: $spacing-sm;
+}
+
+.tips-text {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.submit-btn {
+  padding: $spacing-sm $spacing-lg;
+  border-radius: $radius-full;
+  background-color: $color-neutral-300;
+  text-align: center;
+  transition: all $duration-fast;
+
+  &--active {
+    background-color: $color-primary-600;
+
+    .submit-text {
+      color: $text-inverse;
+      font-weight: $font-weight-medium;
+    }
+  }
+}
+
+.submit-text {
+  font-size: $font-size-base;
+  color: $text-tertiary;
+}

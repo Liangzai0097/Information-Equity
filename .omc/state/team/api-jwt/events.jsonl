@@ -1,0 +1,4 @@
+{"event_id":"3ef43544-d189-4efb-87b4-196b199ab4b0","team":"api-jwt","created_at":"2026-04-11T07:33:00.096Z","type":"team_leader_nudge","worker":"leader-fixed","reason":"startup_manual_intervention_required:worker-1:claude_startup_evidence_missing"}
+{"event_id":"2f17de79-166e-4510-af0f-400289e0701f","team":"api-jwt","created_at":"2026-04-11T07:33:02.878Z","type":"team_leader_nudge","worker":"leader-fixed","reason":"startup_manual_intervention_required:worker-2:claude_startup_evidence_missing"}
+{"event_id":"04c1c2f1-03ce-42f4-b9af-3caa8d6d1769","team":"api-jwt","created_at":"2026-04-11T07:33:05.649Z","type":"team_leader_nudge","worker":"leader-fixed","reason":"startup_manual_intervention_required:worker-3:claude_startup_evidence_missing"}
+{"event_id":"c705952a-864d-4ff3-8cea-a4b79ea54488","team":"api-jwt","created_at":"2026-04-11T07:33:05.653Z","type":"team_leader_nudge","worker":"leader-fixed","reason":"start_team_v2: workers=3 tasks=3 panes=3"}

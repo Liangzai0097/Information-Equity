@@ -1,0 +1,274 @@
+@import '../../styles/variables.scss';
+
+.detail-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+}
+
+.detail-header {
+  background-color: $bg-primary;
+  padding: $spacing-lg $spacing-md;
+  padding-top: calc($spacing-lg + 88px);
+}
+
+.type-badge {
+  display: inline-flex;
+  padding: 8rpx 20rpx;
+  border-radius: $radius-full;
+  margin-bottom: $spacing-sm;
+}
+
+.type-text {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $text-inverse;
+}
+
+.detail-title {
+  display: block;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $text-primary;
+  line-height: 1.4;
+  margin-bottom: $spacing-sm;
+}
+
+.meta-info {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.meta-time,
+.meta-views {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.author-card {
+  display: flex;
+  align-items: center;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.author-avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: $radius-full;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: $spacing-md;
+}
+
+.avatar-text {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $text-inverse;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+  margin-bottom: 6rpx;
+}
+
+.author-meta {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}
+
+.company-section {
+  display: flex;
+  gap: $spacing-md;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.company-badge,
+.position-badge {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: $bg-secondary;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-lg;
+}
+
+.company-label,
+.position-label {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+  margin-bottom: 6rpx;
+}
+
+.company-name {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-600;
+}
+
+.position-name {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-primary;
+}
+
+.content-section {
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.rich-content {
+  font-size: $font-size-base;
+  line-height: 1.8;
+  color: $text-secondary;
+}
+
+.tags-section {
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.section-label {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-secondary;
+  margin-bottom: $spacing-sm;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.actions-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rpx;
+  transition: all $duration-fast;
+
+  &--active {
+    .action-icon {
+      transform: scale(1.2);
+    }
+  }
+}
+
+.action-icon {
+  font-size: 48rpx;
+  transition: all $duration-fast;
+}
+
+.action-count {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.action-label {
+  font-size: $font-size-xs;
+  color: $text-tertiary;
+}
+
+.comments-section {
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  margin-top: 16rpx;
+}
+
+.comments-header {
+  margin-bottom: $spacing-sm;
+}
+
+.comments-title {
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+}
+
+.comments-list {
+  margin-top: $spacing-sm;
+}
+
+.no-comments {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-lg 0;
+}
+
+.no-comments-text {
+  font-size: $font-size-sm;
+  color: $text-tertiary;
+}
+
+.comment-input-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  background-color: $bg-primary;
+  padding: $spacing-sm $spacing-md;
+  padding-bottom: calc($spacing-sm + env(safe-area-inset-bottom));
+  box-shadow: 0 -4rpx 16rpx rgba(0, 0, 0, 0.05);
+  z-index: 100;
+}
+
+.input-wrapper {
+  flex: 1;
+  background-color: $bg-secondary;
+  border-radius: $radius-full;
+  padding: $spacing-sm $spacing-md;
+}
+
+.comment-input {
+  font-size: $font-size-sm;
+  color: $text-primary;
+}
+
+.submit-btn {
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-full;
+  background-color: $color-neutral-300;
+  transition: all $duration-fast;
+
+  &--active {
+    background-color: $color-primary-600;
+
+    .submit-text {
+      color: $text-inverse;
+    }
+  }
+}
+
+.submit-text {
+  font-size: $font-size-sm;
+  color: $text-tertiary;
+}

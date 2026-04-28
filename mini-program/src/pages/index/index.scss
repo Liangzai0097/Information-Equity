@@ -1,0 +1,152 @@
+@import "../../styles/variables.scss";
+
+.index-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, #00b894 100%);
+  padding: $spacing-lg $spacing-md;
+  padding-top: calc($spacing-lg + 88px);
+
+  &-logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: $spacing-sm;
+  }
+
+  .logo-icon {
+    font-size: 48px;
+    margin-right: $spacing-sm;
+  }
+
+  .logo-text {
+    font-size: 40px;
+    font-weight: $font-weight-bold;
+    color: $text-white;
+  }
+
+  &-subtitle {
+    font-size: $font-size-sm;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: $spacing-xs;
+  }
+}
+
+.hero {
+  background-color: $bg-primary;
+  margin: $spacing-md;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-md;
+
+  &-welcome {
+    margin-bottom: $spacing-md;
+  }
+
+  .welcome-title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: $spacing-xs;
+  }
+
+  .welcome-desc {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    line-height: 1.6;
+  }
+
+  &-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: $spacing-md 0;
+    background-color: $bg-secondary;
+    border-radius: $radius-md;
+  }
+
+  .stat-item {
+    flex: 1;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: 40px;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    margin-bottom: 8px;
+  }
+
+  .stat-label {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+  }
+
+  .stat-divider {
+    width: 2px;
+    height: 60px;
+    background-color: $border-color;
+  }
+}
+
+.section {
+  margin: $spacing-md;
+
+  &-title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: $spacing-sm;
+  }
+
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $spacing-sm;
+  }
+
+  &-more {
+    font-size: $font-size-sm;
+    color: $color-primary;
+  }
+}
+
+.navigation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-sm;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.footer {
+  background-color: $bg-primary;
+  padding: $spacing-lg $spacing-md;
+  margin-top: $spacing-lg;
+  text-align: center;
+
+  &-content {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  &-text {
+    font-size: $font-size-sm;
+    color: $text-primary;
+    font-weight: $font-weight-medium;
+    margin-bottom: 8px;
+  }
+
+  &-desc {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+  }
+}

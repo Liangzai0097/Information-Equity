@@ -1,0 +1,40 @@
+@import '../../styles/variables.scss';
+
+.navigation-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: $bg-primary;
+  border-radius: $radius-lg;
+  padding: $spacing-md $spacing-sm;
+  box-shadow: $shadow-sm;
+  transition: all $animation-duration-fast;
+  min-height: 180px;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-md;
+  }
+
+  &-icon {
+    font-size: 56px;
+    margin-bottom: $spacing-sm;
+  }
+
+  &-content {
+    text-align: center;
+  }
+
+  &-title {
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: 8px;
+  }
+
+  &-subtitle {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+  }
+}

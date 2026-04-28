@@ -1,0 +1,171 @@
+@import '../../styles/variables.scss';
+
+.experience-card {
+  background-color: $bg-primary;
+  border-radius: $radius-xl;
+  padding: $spacing-md;
+  margin-bottom: $spacing-sm;
+  box-shadow: $shadow-sm;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.99);
+    box-shadow: $shadow-md;
+  }
+
+  &__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__author {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .author-avatar {
+    width: 80rpx;
+    height: 80rpx;
+    border-radius: $radius-full;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-right: $spacing-sm;
+  }
+
+  .avatar-text {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-inverse;
+  }
+
+  .author-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .author-name {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .author-meta {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+    margin-top: 4rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__type {
+    flex-shrink: 0;
+    padding: 8rpx 20rpx;
+    border-radius: $radius-full;
+    margin-left: $spacing-sm;
+  }
+
+  .type-text {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    color: $text-inverse;
+  }
+
+  &__body {
+    margin-bottom: $spacing-sm;
+  }
+
+  .company-info {
+    display: flex;
+    align-items: center;
+    gap: 12rpx;
+    margin-bottom: 12rpx;
+  }
+
+  .company-name {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-primary-600;
+    background-color: $color-primary-50;
+    padding: 6rpx 16rpx;
+    border-radius: $radius-sm;
+  }
+
+  .position-name {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+  }
+
+  .experience-title {
+    display: block;
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: 12rpx;
+    line-height: 1.4;
+  }
+
+  .experience-preview {
+    display: block;
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    line-height: 1.6;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12rpx;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: $spacing-sm;
+    border-top: 1px solid $border-secondary;
+  }
+
+  .stats {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+  }
+
+  .stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8rpx;
+  }
+
+  .stat-icon {
+    font-size: 28rpx;
+  }
+
+  .stat-count {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+  }
+
+  .created-time {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+  }
+}

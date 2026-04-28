@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "Worker 1: 实现用户认证模块 API（登录/注册/JWT）",
+  "description": "实现用户认证模块 API（登录/注册/JWT）",
+  "status": "pending",
+  "owner": null,
+  "result": null,
+  "created_at": "2026-04-11T07:32:56.890Z"
+}

@@ -1,0 +1,56 @@
+@import '../../styles/variables.scss';
+
+.resource-item {
+  display: flex;
+  align-items: center;
+  background-color: $bg-primary;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  margin-bottom: $spacing-sm;
+  box-shadow: $shadow-sm;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-md;
+  }
+
+  .resource-icon {
+    font-size: 48rpx;
+    margin-right: $spacing-sm;
+  }
+
+  .resource-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .resource-title {
+    font-size: $font-size-md;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+    margin-bottom: 8rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .resource-meta {
+    display: flex;
+    align-items: center;
+  }
+
+  .resource-type {
+    font-size: $font-size-xs;
+    color: $color-primary-600;
+    background-color: $color-primary-50;
+    padding: 4rpx 12rpx;
+    border-radius: $radius-default;
+  }
+
+  .resource-arrow {
+    font-size: $font-size-lg;
+    color: $text-tertiary;
+    margin-left: $spacing-sm;
+  }
+}

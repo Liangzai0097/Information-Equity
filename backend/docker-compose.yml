@@ -1,0 +1,74 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: infoequity-backend
+    ports:
+      - '8080:8080'
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+      - DATABASE_URL=jdbc:postgresql://db:5432/infoequity
+      - DATABASE_USERNAME=admin
+      - DATABASE_PASSWORD=password
+      - MONGO_URI=mongodb://mongo:27017/infoequity
+      - REDIS_URL=redis://redis:6379
+      - JWT_SECRET=${JWT_SECRET:-change-this-secret-key-in-production-min-256-bits}
+    depends_on:
+      - db
+      - mongo
+      - redis
+    networks:
+      - infoequity-network
+    restart: unless-stopped
+
+  db:
+    image: postgres:15-alpine
+    container_name: infoequity-postgres
+    environment:
+      - POSTGRES_DB=infoequity
+      - POSTGRES_USER=admin
+      - POSTGRES_PASSWORD=password
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    networks:
+      - infoequity-network
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6
+    container_name: infoequity-mongo
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo_data:/data/db
+      - ./init-mongo.js:/docker-entrypoint-initdb.d/init-mongo.js
+    networks:
+      - infoequity-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: infoequity-redis
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    networks:
+      - infoequity-network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  mongo_data:
+  redis_data:
+
+networks:
+  infoequity-network:
+    driver: bridge

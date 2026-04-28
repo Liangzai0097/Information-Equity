@@ -1,0 +1,73 @@
+@import '../../styles/variables.scss';
+
+.user-avatar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &__image {
+    border-radius: $radius-full;
+    box-shadow: $shadow-default;
+  }
+
+  &__placeholder {
+    border-radius: $radius-full;
+    background: linear-gradient(135deg, $color-primary-400, $color-primary-600);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80rpx;
+    font-weight: $font-weight-bold;
+    color: $text-inverse;
+    box-shadow: $shadow-default;
+  }
+
+  &__edit {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 56rpx;
+    height: 56rpx;
+    border-radius: $radius-full;
+    background-color: $color-primary-500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: $shadow-md;
+    transition: all $duration-fast;
+
+    &:active {
+      transform: scale(0.9);
+    }
+
+    .edit-icon {
+      font-size: 28rpx;
+    }
+  }
+
+  &--sm {
+    .user-avatar__placeholder {
+      font-size: 40rpx;
+    }
+
+    .user-avatar__edit {
+      width: 40rpx;
+      height: 40rpx;
+      font-size: 20rpx;
+    }
+  }
+
+  &--lg,
+  &--xl {
+    .user-avatar__placeholder {
+      font-size: 100rpx;
+    }
+
+    .user-avatar__edit {
+      width: 64rpx;
+      height: 64rpx;
+      font-size: 32rpx;
+    }
+  }
+}

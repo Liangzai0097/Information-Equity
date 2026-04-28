@@ -1,0 +1,87 @@
+@import '../../styles/variables.scss';
+
+.skill-card {
+  background-color: $bg-primary;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-sm;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-md;
+  }
+
+  .skill-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $spacing-sm;
+  }
+
+  .skill-category {
+    font-size: $font-size-xs;
+    color: $text-inverse;
+    padding: 4rpx 12rpx;
+    border-radius: $radius-default;
+    font-weight: $font-weight-medium;
+  }
+
+  .skill-importance {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80rpx;
+
+    .importance-value {
+      font-size: 40rpx;
+      font-weight: $font-weight-bold;
+      color: $color-primary-600;
+      line-height: 1;
+    }
+
+    .importance-label {
+      font-size: 20rpx;
+      color: $text-tertiary;
+      margin-top: 4rpx;
+    }
+  }
+
+  .skill-title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: 8rpx;
+    line-height: 1.4;
+  }
+
+  .skill-description {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    line-height: 1.6;
+    margin-bottom: $spacing-sm;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .skill-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: $spacing-sm;
+    border-top: 1px solid $border-secondary;
+  }
+
+  .difficulty-section {
+    display: flex;
+    align-items: center;
+    gap: 8rpx;
+
+    .difficulty-label {
+      font-size: $font-size-xs;
+      color: $text-tertiary;
+    }
+  }
+}

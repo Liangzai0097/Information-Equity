@@ -1,0 +1,92 @@
+@import '../../styles/variables.scss';
+
+.comment-item {
+  display: flex;
+  padding: $spacing-md 0;
+  border-bottom: 1px solid $border-secondary;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &__avatar {
+    width: 72rpx;
+    height: 72rpx;
+    border-radius: $radius-full;
+    background: linear-gradient(135deg, $color-primary-400 0%, $color-primary-600 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-right: $spacing-sm;
+  }
+
+  .avatar-text {
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    color: $text-inverse;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .comment-header {
+    display: flex;
+    align-items: center;
+    gap: 12rpx;
+    margin-bottom: 8rpx;
+  }
+
+  .comment-author {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+  }
+
+  .comment-school {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+  }
+
+  .comment-text {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    line-height: 1.6;
+    margin-bottom: 12rpx;
+    word-break: break-all;
+  }
+
+  .comment-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .comment-time {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+  }
+
+  .comment-actions {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+  }
+
+  .action-btn {
+    display: flex;
+    align-items: center;
+    gap: 6rpx;
+  }
+
+  .action-icon {
+    font-size: 28rpx;
+  }
+
+  .action-count {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+  }
+}

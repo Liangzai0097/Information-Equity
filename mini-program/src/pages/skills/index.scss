@@ -1,0 +1,105 @@
+@import '../../styles/variables.scss';
+
+.skills-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.search-section {
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  padding-top: calc($spacing-md + 88px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: $bg-secondary;
+  border-radius: $radius-full;
+  padding: $spacing-sm $spacing-md;
+  box-shadow: $shadow-sm;
+
+  .search-icon {
+    font-size: 32rpx;
+    margin-right: $spacing-sm;
+  }
+
+  .search-input {
+    flex: 1;
+    font-size: $font-size-base;
+    color: $text-tertiary;
+  }
+}
+
+.filter-section {
+  background-color: $bg-primary;
+  padding: 0 $spacing-md $spacing-md;
+  position: sticky;
+  top: 180rpx;
+  z-index: 9;
+}
+
+.category-tabs {
+  display: flex;
+  gap: $spacing-sm;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  padding-bottom: 4rpx;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.category-tab {
+  flex-shrink: 0;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-full;
+  background-color: $bg-secondary;
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  transition: all $duration-fast;
+
+  &--active {
+    background-color: $color-primary-600;
+    color: $text-inverse;
+    font-weight: $font-weight-medium;
+  }
+}
+
+.skills-section {
+  padding: $spacing-md;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-md;
+}
+
+.section-title {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+}
+
+.section-count {
+  font-size: $font-size-sm;
+  color: $text-tertiary;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-sm;
+}
+
+.skill-card-wrapper {
+  break-inside: avoid;
+}

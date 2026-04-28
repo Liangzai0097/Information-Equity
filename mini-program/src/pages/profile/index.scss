@@ -1,0 +1,199 @@
+@import '../../styles/variables.scss';
+
+.profile-page {
+  min-height: 100vh;
+  background-color: $bg-primary;
+  padding-bottom: 200rpx;
+}
+
+.profile-header {
+  position: relative;
+  padding-bottom: $spacing-8;
+
+  &__bg {
+    height: 240rpx;
+    background: linear-gradient(135deg, $color-primary-500, $color-primary-700);
+    border-radius: 0 0 $radius-3xl $radius-3xl;
+  }
+
+  &__content {
+    position: absolute;
+    top: 120rpx;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-3;
+  }
+}
+
+.profile-name {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $text-primary;
+  margin-top: $spacing-2;
+}
+
+.profile-student-id {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}
+
+.profile-body {
+  padding: $spacing-4;
+}
+
+.section {
+  margin-bottom: $spacing-6;
+
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $spacing-3;
+  }
+
+  &-title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+  }
+
+  &-action {
+    font-size: $font-size-sm;
+    color: $color-primary-600;
+    padding: $spacing-1 $spacing-3;
+    border-radius: $radius-md;
+    transition: all $duration-fast;
+
+    &:active {
+      background-color: $color-primary-50;
+    }
+  }
+
+  &-count {
+    font-size: $font-size-sm;
+    color: $text-tertiary;
+  }
+}
+
+.info-card {
+  background-color: $bg-card;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-sm;
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-2;
+}
+
+.interest-tag {
+  padding: $spacing-2 $spacing-4;
+  background-color: $color-secondary-50;
+  color: $color-secondary-700;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-2;
+}
+
+.skill-tag {
+  padding: $spacing-2 $spacing-4;
+  background-color: $color-primary-50;
+  color: $color-primary-700;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-12 $spacing-4;
+  background-color: $bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+
+  &__icon {
+    font-size: 80rpx;
+    margin-bottom: $spacing-3;
+    opacity: 0.6;
+  }
+
+  &__text {
+    font-size: $font-size-base;
+    color: $text-secondary;
+  }
+}
+
+.profile-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: $spacing-3;
+  padding: $spacing-4;
+  background-color: $bg-white;
+  box-shadow: 0 -4rpx 16rpx rgba(0, 0, 0, 0.04);
+  safe-area-inset-bottom: constant(safe-area-inset-bottom);
+  safe-area-inset-bottom: env(safe-area-inset-bottom);
+}
+
+.footer-button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-3;
+  border-radius: $radius-lg;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &--settings {
+    background-color: $bg-secondary;
+
+    .footer-button__text {
+      color: $text-primary;
+    }
+  }
+
+  &--logout {
+    background-color: $color-error-50;
+
+    .footer-button__text {
+      color: $color-error-600;
+    }
+  }
+
+  &__icon {
+    font-size: $font-size-xl;
+    margin-bottom: $spacing-1;
+  }
+
+  &__text {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+  }
+}

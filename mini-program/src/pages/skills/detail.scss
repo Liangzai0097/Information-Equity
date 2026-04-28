@@ -1,0 +1,228 @@
+@import '../../styles/variables.scss';
+
+.skill-detail-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: $font-size-lg;
+  color: $text-tertiary;
+}
+
+.skill-header {
+  padding: $spacing-lg $spacing-md;
+  padding-top: calc($spacing-lg + 88px);
+  color: $text-inverse;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+    pointer-events: none;
+  }
+}
+
+.skill-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-md;
+}
+
+.skill-category {
+  font-size: $font-size-sm;
+  background-color: rgba(255, 255, 255, 0.25);
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-full;
+  backdrop-filter: blur(10px);
+}
+
+.skill-importance-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-md;
+  backdrop-filter: blur(10px);
+
+  .importance-value {
+    font-size: 48rpx;
+    font-weight: $font-weight-bold;
+    line-height: 1;
+  }
+
+  .importance-label {
+    font-size: 20rpx;
+    margin-top: 4rpx;
+  }
+}
+
+.skill-title {
+  font-size: 52rpx;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-md;
+  line-height: 1.3;
+}
+
+.skill-difficulty {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+
+  .difficulty-label {
+    font-size: $font-size-sm;
+    opacity: 0.9;
+  }
+}
+
+.skill-body {
+  padding: $spacing-md;
+  margin-top: -$spacing-sm;
+  background-color: $bg-secondary;
+  border-radius: $radius-xl $radius-xl 0 0;
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  margin-bottom: $spacing-lg;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.section-title {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $text-primary;
+  margin-bottom: $spacing-sm;
+  display: flex;
+  align-items: center;
+
+  &::before {
+    content: '';
+    width: 6rpx;
+    height: 32rpx;
+    background-color: $color-primary-500;
+    border-radius: $radius-full;
+    margin-right: $spacing-sm;
+  }
+}
+
+.skill-description {
+  font-size: $font-size-base;
+  color: $text-secondary;
+  line-height: 1.8;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+}
+
+.prerequisites-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.prerequisite-item {
+  display: flex;
+  align-items: center;
+  background-color: $bg-primary;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-md;
+  }
+
+  .prerequisite-icon {
+    font-size: 32rpx;
+    margin-right: $spacing-sm;
+  }
+
+  .prerequisite-name {
+    flex: 1;
+    font-size: $font-size-base;
+    color: $text-primary;
+    font-weight: $font-weight-medium;
+  }
+}
+
+.resources-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.related-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.related-skill-item {
+  padding: $spacing-sm $spacing-md;
+  background-color: $bg-primary;
+  border-radius: $radius-full;
+  font-size: $font-size-sm;
+  color: $text-primary;
+  box-shadow: $shadow-sm;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.95);
+    box-shadow: $shadow-md;
+  }
+}
+
+.action-section {
+  margin-top: $spacing-lg;
+  padding-top: $spacing-md;
+  border-top: 1px solid $border-secondary;
+}
+
+.mark-learned-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, $color-primary-500 0%, $color-primary-700 100%);
+  padding: $spacing-md;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-button;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-md;
+  }
+
+  .button-icon {
+    font-size: 40rpx;
+    color: $text-inverse;
+    margin-right: $spacing-sm;
+    font-weight: $font-weight-bold;
+  }
+
+  .button-text {
+    font-size: $font-size-lg;
+    color: $text-inverse;
+    font-weight: $font-weight-semibold;
+  }
+}

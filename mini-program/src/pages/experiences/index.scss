@@ -1,0 +1,135 @@
+@import '../../styles/variables.scss';
+
+.experiences-page {
+  min-height: 100vh;
+  background-color: $bg-secondary;
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+}
+
+.header-section {
+  background: linear-gradient(135deg, $color-primary-600 0%, $color-primary-800 100%);
+  padding: $spacing-lg $spacing-md;
+  padding-top: calc($spacing-lg + 88px);
+}
+
+.header-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-text {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $text-inverse;
+  margin-bottom: 8rpx;
+}
+
+.title-desc {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.filter-section {
+  background-color: $bg-primary;
+  padding: $spacing-sm $spacing-md;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: $shadow-sm;
+}
+
+.type-tabs {
+  display: flex;
+  gap: $spacing-sm;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  padding-bottom: 4rpx;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.type-tab {
+  flex-shrink: 0;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-full;
+  background-color: $bg-secondary;
+  transition: all $duration-fast;
+
+  &--active {
+    background-color: $color-primary-600;
+
+    .tab-text {
+      color: $text-inverse;
+      font-weight: $font-weight-medium;
+    }
+  }
+}
+
+.tab-text {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}
+
+.experiences-list {
+  padding: $spacing-sm $spacing-md;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-16 $spacing-md;
+  background-color: $bg-primary;
+  border-radius: $radius-xl;
+  margin-top: $spacing-md;
+}
+
+.empty-icon {
+  font-size: 96rpx;
+  margin-bottom: $spacing-sm;
+}
+
+.empty-text {
+  font-size: $font-size-sm;
+  color: $text-tertiary;
+}
+
+.loading-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-md;
+}
+
+.loading-text {
+  font-size: $font-size-sm;
+  color: $text-tertiary;
+}
+
+.fab-button {
+  position: fixed;
+  right: 32rpx;
+  bottom: calc(180rpx + env(safe-area-inset-bottom));
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: $radius-full;
+  background: linear-gradient(135deg, $color-primary-500 0%, $color-primary-600 100%);
+  box-shadow: $shadow-lg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  transition: all $duration-fast;
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.fab-icon {
+  font-size: 48rpx;
+}

@@ -1,0 +1,22 @@
+{
+  "miniprogramRoot": "./dist",
+  "projectname": "信息平权平台",
+  "description": "基于真实经验的工科生职业导航系统",
+  "appid": "your-app-id",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.0.0",
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  }
+}

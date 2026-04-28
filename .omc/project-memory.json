@@ -1,0 +1,235 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776001761520,
+  "projectRoot": "/Users/tangliang/Desktop/Information-Equity",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": ">=18.0.0",
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "npm",
+    "runtime": "Node.js 18.0.0"
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": "npm test",
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "concurrently \"npm run dev:mini-program\" \"npm run dev:web\"",
+      "dev:mini-program": "npm run dev --workspace=mini-program",
+      "dev:web": "npm run dev --workspace=web-frontend",
+      "build": "npm run build --workspaces",
+      "build:mini-program": "npm run build --workspace=mini-program",
+      "build:web": "npm run build --workspace=web-frontend",
+      "test": "npm run test --workspaces",
+      "test:mini-program": "npm run test --workspace=mini-program",
+      "test:web": "npm run test --workspace=web-frontend",
+      "lint": "npm run lint --workspaces",
+      "lint:fix": "npm run lint:fix --workspaces",
+      "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
+      "clean": "npm run clean --workspaces && rm -rf node_modules"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": true,
+    "workspaces": [
+      "mini-program",
+      "web-frontend",
+      "shared"
+    ],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "backend": {
+      "path": "backend",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1776001761501,
+      "keyFiles": [
+        "BACKEND_DESIGN.md",
+        "Dockerfile",
+        "README.md",
+        "docker-compose.yml",
+        "pom.xml"
+      ]
+    },
+    "mini-program": {
+      "path": "mini-program",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1776001761501,
+      "keyFiles": [
+        "README.md",
+        "cypress.config.ts",
+        "jest.config.ts",
+        "jest.setup.ts",
+        "package.json"
+      ]
+    },
+    "shared": {
+      "path": "shared",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776001761509,
+      "keyFiles": [
+        "tsconfig.json"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1776001761509,
+      "keyFiles": []
+    },
+    "web-frontend": {
+      "path": "web-frontend",
+      "purpose": null,
+      "fileCount": 13,
+      "lastAccessed": 1776001761510,
+      "keyFiles": [
+        "README.md",
+        "cypress.config.ts",
+        "jest.config.ts",
+        "jest.setup.ts",
+        "next-env.d.ts"
+      ]
+    },
+    "backend/src": {
+      "path": "backend/src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1776001761510,
+      "keyFiles": []
+    },
+    "mini-program/__tests__": {
+      "path": "mini-program/__tests__",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1776001761510,
+      "keyFiles": [
+        "example.test.tsx"
+      ]
+    },
+    "mini-program/config": {
+      "path": "mini-program/config",
+      "purpose": "Configuration files",
+      "fileCount": 1,
+      "lastAccessed": 1776001761510,
+      "keyFiles": [
+        "index.ts"
+      ]
+    },
+    "mini-program/src": {
+      "path": "mini-program/src",
+      "purpose": "Source code",
+      "fileCount": 3,
+      "lastAccessed": 1776001761511,
+      "keyFiles": [
+        "app.config.ts",
+        "app.scss",
+        "app.tsx"
+      ]
+    },
+    "shared/components": {
+      "path": "shared/components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1776001761511,
+      "keyFiles": []
+    },
+    "shared/mocks": {
+      "path": "shared/mocks",
+      "purpose": "Mock data",
+      "fileCount": 1,
+      "lastAccessed": 1776001761511,
+      "keyFiles": [
+        "index.ts"
+      ]
+    },
+    "shared/types": {
+      "path": "shared/types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1776001761511,
+      "keyFiles": [
+        "index.ts"
+      ]
+    },
+    "shared/utils": {
+      "path": "shared/utils",
+      "purpose": "Utility functions",
+      "fileCount": 2,
+      "lastAccessed": 1776001761511,
+      "keyFiles": [
+        "helpers.ts",
+        "validation.ts"
+      ]
+    },
+    "src/types": {
+      "path": "src/types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1776001761512,
+      "keyFiles": [
+        "index.ts"
+      ]
+    },
+    "src/utils": {
+      "path": "src/utils",
+      "purpose": "Utility functions",
+      "fileCount": 1,
+      "lastAccessed": 1776001761512,
+      "keyFiles": [
+        "validation.ts"
+      ]
+    },
+    "web-frontend/__tests__": {
+      "path": "web-frontend/__tests__",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1776001761512,
+      "keyFiles": [
+        "example.test.tsx"
+      ]
+    },
+    "web-frontend/app": {
+      "path": "web-frontend/app",
+      "purpose": "Application code",
+      "fileCount": 4,
+      "lastAccessed": 1776001761512,
+      "keyFiles": [
+        "globals.css",
+        "layout.tsx",
+        "page.module.css"
+      ]
+    },
+    "web-frontend/components": {
+      "path": "web-frontend/components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1776001761512,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}

@@ -1,0 +1,38 @@
+@import '../../styles/variables.scss';
+
+.school-selector {
+  width: 100%;
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-3 $spacing-4;
+    background-color: $bg-white;
+    border: 1px solid $border-primary;
+    border-radius: $radius-md;
+    transition: all $duration-fast;
+
+    &:active {
+      background-color: $bg-secondary;
+    }
+  }
+
+  &__value {
+    flex: 1;
+    font-size: $font-size-base;
+    color: $text-primary;
+  }
+
+  &__arrow {
+    font-size: $font-size-xs;
+    color: $text-tertiary;
+    margin-left: $spacing-2;
+  }
+
+  &--placeholder {
+    .school-selector__value {
+      color: $text-tertiary;
+    }
+  }
+}

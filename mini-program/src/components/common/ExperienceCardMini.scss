@@ -1,0 +1,124 @@
+@import '../../styles/variables.scss';
+
+.experience-card-mini {
+  background-color: $bg-primary;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-sm;
+  transition: all $animation-duration-fast;
+
+  &:active {
+    transform: scale(0.99);
+    box-shadow: $shadow-md;
+  }
+
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $spacing-sm;
+  }
+
+  &-author {
+    display: flex;
+    align-items: center;
+  }
+
+  .author-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: $radius-full;
+    background: linear-gradient(135deg, $color-primary 0%, #00b894 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $text-white;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    margin-right: $spacing-sm;
+  }
+
+  .author-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .author-name {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+  }
+
+  .author-school {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+    margin-top: 4px;
+  }
+
+  &-company {
+    font-size: $font-size-xs;
+    color: $color-primary;
+    font-weight: $font-weight-medium;
+    background-color: rgba($color-primary, 0.1);
+    padding: 8px 16px;
+    border-radius: $radius-sm;
+  }
+
+  &-body {
+    margin-bottom: $spacing-sm;
+  }
+
+  .experience-position {
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin-bottom: 12px;
+  }
+
+  .experience-content {
+    font-size: $font-size-sm;
+    color: $text-secondary;
+    line-height: 1.6;
+  }
+
+  &-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .experience-tags {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    flex: 1;
+  }
+
+  .tag {
+    font-size: 22px;
+    color: $text-secondary;
+    background-color: $bg-secondary;
+    padding: 6px 16px;
+    border-radius: $radius-sm;
+  }
+
+  .experience-stats {
+    display: flex;
+    gap: $spacing-sm;
+  }
+
+  .stat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .stat-icon {
+    font-size: 28px;
+  }
+
+  .stat-count {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+  }
+}

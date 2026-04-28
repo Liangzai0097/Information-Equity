@@ -1,0 +1,64 @@
+@import '../../styles/variables.scss';
+
+.info-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-4 $spacing-5;
+  background-color: $bg-card;
+  border-bottom: 1px solid $border-secondary;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &--clickable {
+    cursor: pointer;
+    transition: background-color $duration-fast;
+
+    &:active {
+      background-color: $bg-secondary;
+    }
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+  }
+
+  &__icon {
+    font-size: $font-size-lg;
+    width: 48rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__label {
+    font-size: $font-size-base;
+    color: $text-primary;
+    font-weight: $font-weight-medium;
+  }
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+  }
+
+  &__value {
+    font-size: $font-size-base;
+    color: $text-secondary;
+    max-width: 400rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__arrow {
+    font-size: $font-size-xl;
+    color: $text-tertiary;
+    font-weight: $font-weight-light;
+  }
+}
